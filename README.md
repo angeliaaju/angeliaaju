@@ -1,0 +1,67 @@
+<!--
+  Profile README for Angelia Aju Mathai
+  Keep this page evidence-led: update project descriptions and links as public artifacts mature.
+-->
+
+<h1 align="center">Angelia Aju Mathai</h1>
+<p align="center">
+  <strong>Electronics & Communication Engineering · NIT Calicut</strong><br/>
+  Research interests in intelligent decision-making, machine learning, and dependable systems
+</p>
+
+<p align="center">
+  <a href="https://angelia-one-beta.vercel.app">Portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Angeliaaju">GitHub</a>
+</p>
+
+---
+
+## Research interests
+
+I am interested in how intelligent systems reason and act when information is incomplete, environments shift, and software must remain reliable.
+
+- **Decision-making under uncertainty** — POMDPs, belief-space planning, Monte Carlo tree search, and multi-agent systems.
+- **Machine learning** — generative models, image translation, model robustness, and distribution shifts.
+- **Reliable systems** — distributed services, fault injection, resilience testing, and cloud infrastructure.
+
+## Research
+
+| Project | Research direction |
+|---|---|
+| **Deep-POMCP** | POMCP-based belief-space planning for multi-agent pursuit–evasion, with a hybrid planning direction combining sampling-based planning and A*. |
+| **EHC-CycleGAN** | CBCT-to-synthetic-CT image translation for radiation-therapy imaging workflows. |
+| **Shift Algebra** | Exploratory mathematical modelling of model behaviour under composed image transformations. |
+
+Project descriptions and supporting context are collected in my [research portfolio](https://angelia-one-beta.vercel.app).
+
+## Engineering
+
+- **Oracle Cloud Infrastructure** — Software Engineering Intern working on an agent-ready fault-injection framework for resilience testing in OCI File Storage Services.
+- **Scalable microservices** — containerized services and observability with Docker, Kubernetes, Prometheus, and Grafana.
+- **PantrySync** — an IoT smart-kitchen prototype connecting device telemetry, cloud services, an API, and a mobile application.
+- **Smritim** — a Flutter and Node.js platform for medication-adherence and adverse-drug-reaction reporting workflows.
+
+## Technical toolkit
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts,c,cpp,dart,flutter,pytorch,docker,kubernetes,aws,azure,git,linux&perline=8" alt="Technology icons" />
+</p>
+
+**Also:** SQL · Verilog · Spring Boot · Node.js · Express · MySQL · PostgreSQL · Terraform
+
+## Selected repositories
+
+| Repository | Focus |
+|---|---|
+| [Portfolio](https://github.com/Angeliaaju/portfolio) | Research and engineering case studies |
+| [PantrySync](https://github.com/Angeliaaju/pantrysync) | IoT, cloud, and mobile application |
+| [Code.INIT()](https://github.com/Angeliaaju/codeinithackathonnitc) | Containerized microservice architecture |
+| [Smritim App](https://github.com/Angeliaaju/smritim-app) | Flutter client |
+| [Smritim Backend](https://github.com/Angeliaaju/smritim-backend) | Node.js API |
+
+---
+
+<p align="center">
+  <em>Research-led engineering, with an interest in uncertainty, intelligent systems, and infrastructure that can be trusted.</em>
+</p>
