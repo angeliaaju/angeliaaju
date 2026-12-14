@@ -27,13 +27,11 @@ I am interested in how intelligent systems reason and act when information is in
 
 ## Research
 
-| Project | Research direction |
-|---|---|
-| **Deep-POMCP** | POMCP-based belief-space planning for multi-agent pursuit–evasion, with a hybrid planning direction combining sampling-based planning and A*. |
-| **EHC-CycleGAN** | CBCT-to-synthetic-CT image translation for radiation-therapy imaging workflows. |
-| **Shift Algebra** | Exploratory mathematical modelling of model behaviour under composed image transformations. |
-
-Project descriptions and supporting context are collected in my [research portfolio](https://angelia-one-beta.vercel.app).
+| Project | Research direction | Detailed brief |
+|---|---|---|
+| **Deep-POMCP** | Neural belief-space planning for decentralized multi-agent pursuit–evasion. | [Research brief](https://github.com/Angeliaaju/portfolio/blob/main/DEEP-POMCP.md) · [Case study](https://angelia-one-beta.vercel.app/projects/deep-pomcp) |
+| **EHC-CycleGAN** | Edge- and HU-conditioned CBCT-to-synthetic-CT image translation. | [Research brief](https://github.com/Angeliaaju/portfolio/blob/main/EHC-CYCLEGAN.md) · [Case study](https://angelia-one-beta.vercel.app/projects/ehc-cyclegan) |
+| **Shift Algebra** | Forecasting classifier behaviour under composed image transformations. | [Research brief](https://github.com/Angeliaaju/portfolio/blob/main/SHIFT-ALGEBRA.md) · [Case study](https://angelia-one-beta.vercel.app/projects/shift-algebra) |
 
 ## Engineering
 
