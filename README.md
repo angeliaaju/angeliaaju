@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="research-banner.svg" alt="Research and engineering banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/Angeliaaju/angeliaaju/main/research-banner.svg" alt="Research and engineering banner" width="100%" />
 </p>
 
 <!--
