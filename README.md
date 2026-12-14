@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://angelia-one-beta.vercel.app">Portfolio</a>
+  <a href="https://angelia-portfolio.vercel.app">Portfolio</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/Angeliaaju">GitHub</a>
 </p>
@@ -29,13 +29,13 @@ I am interested in how intelligent systems reason and act when information is in
 - **Machine learning** — generative models, image translation, model robustness, and distribution shifts.
 - **Reliable systems** — distributed services, fault injection, resilience testing, and cloud infrastructure.
 
-## Research
+## Featured research
 
-| Project | Research direction | Detailed brief |
+| Project | Research direction | Project repository · Case study |
 |---|---|---|
-| **Deep-POMCP** | Neural belief-space planning for decentralized multi-agent pursuit–evasion. | [Research brief](https://github.com/Angeliaaju/portfolio/blob/main/DEEP-POMCP.md) · [Case study](https://angelia-one-beta.vercel.app/projects/deep-pomcp) |
-| **EHC-CycleGAN** | Edge- and HU-conditioned CBCT-to-synthetic-CT image translation. | [Research brief](https://github.com/Angeliaaju/portfolio/blob/main/EHC-CYCLEGAN.md) · [Case study](https://angelia-one-beta.vercel.app/projects/ehc-cyclegan) |
-| **Shift Algebra** | Forecasting classifier behaviour under composed image transformations. | [Research brief](https://github.com/Angeliaaju/portfolio/blob/main/SHIFT-ALGEBRA.md) · [Case study](https://angelia-one-beta.vercel.app/projects/shift-algebra) |
+| **Deep-POMCP** | Neural belief-space planning for decentralized multi-agent pursuit–evasion under continuous partial observability. | [Source code](https://github.com/Angeliaaju/Multi-Agent-POMCP) · [Research case study](https://angelia-portfolio.vercel.app/projects/deep-pomcp) |
+| **Shift Algebra** | Composition-aware forecasting of classifier behaviour under composed image transformations, with an emphasis on evidence and limitations. | [Source code](https://github.com/Angeliaaju/ShiftAlgebra) · [Research case study](https://angelia-portfolio.vercel.app/projects/shift-algebra) |
+| **EHC-CycleGAN** | Edge- and HU-conditioned CBCT-to-synthetic-CT image translation. | [Research brief](https://github.com/Angeliaaju/portfolio/blob/main/EHC-CYCLEGAN.md) · [Case study](https://angelia-portfolio.vercel.app/projects/ehc-cyclegan) |
 
 ## Engineering
 
@@ -56,7 +56,8 @@ I am interested in how intelligent systems reason and act when information is in
 
 | Repository | Focus |
 |---|---|
-| [Portfolio](https://github.com/Angeliaaju/portfolio) | Research and engineering case studies |
+| [Multi-Agent-POMCP](https://github.com/Angeliaaju/Multi-Agent-POMCP) | Multi-agent POMDP planning and Deep-POMCP research |
+| [ShiftAlgebra](https://github.com/Angeliaaju/ShiftAlgebra) | Composition-aware distribution-shift forecasting research |
 | [PantrySync](https://github.com/Angeliaaju/pantrysync) | IoT, cloud, and mobile application |
 | [Code.INIT()](https://github.com/Angeliaaju/codeinithackathonnitc) | Containerized microservice architecture |
 | [Smritim App](https://github.com/Angeliaaju/smritim-app) | Flutter client |
