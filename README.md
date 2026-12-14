@@ -56,12 +56,12 @@ I am interested in how intelligent systems reason and act when information is in
 
 | Repository | Focus |
 |---|---|
-| [Multi-Agent-POMCP](https://github.com/Angeliaaju/Multi-Agent-POMCP) | Multi-agent POMDP planning and Deep-POMCP research |
-| [ShiftAlgebra](https://github.com/Angeliaaju/ShiftAlgebra) | Composition-aware distribution-shift forecasting research |
-| [PantrySync](https://github.com/Angeliaaju/pantrysync) | IoT, cloud, and mobile application |
-| [Code.INIT()](https://github.com/Angeliaaju/codeinithackathonnitc) | Containerized microservice architecture |
-| [Smritim App](https://github.com/Angeliaaju/smritim-app) | Flutter client |
-| [Smritim Backend](https://github.com/Angeliaaju/smritim-backend) | Node.js API |
+| [Multi-Agent-POMCP](https://github.com/Angeliaaju/Multi-Agent-POMCP) | **Multi-agent decision-making under partial observability.** Implements and investigates Deep-POMCP-style neural belief-space planning for decentralized pursuit–evasion, combining Monte Carlo tree search with learned representations to support decision-making when agents have incomplete information about the environment. |
+| [ShiftAlgebra](https://github.com/Angeliaaju/ShiftAlgebra) | **Forecasting model behaviour under composed distribution shifts.** Studies how sequences and compositions of image transformations affect classifier performance, developing a composition-aware forecasting perspective and documenting experimental evidence, reproducibility checks, and limitations. |
+| [PantrySync](https://github.com/Angeliaaju/pantrysync) | **IoT-enabled smart-kitchen monitoring system.** Connects ESP32-based device telemetry to Azure cloud services and a Node.js backend, with a Flutter application for viewing and interacting with pantry and refrigerator information. |
+| [Code.INIT()](https://github.com/Angeliaaju/codeinithackathonnitc) | **Scalable, containerized microservice architecture.** Demonstrates service-oriented application design using Dockerized components, Spring Boot, Kubernetes, and observability tooling such as Prometheus and Grafana. |
+| [Smritim App](https://github.com/Angeliaaju/smritim-app) | **Flutter mobile application for medication-support workflows.** Provides the user-facing experience for medicine onboarding, adherence tracking, reminders, safety check-ins, and adverse-drug-reaction reporting. |
+| [Smritim Backend](https://github.com/Angeliaaju/smritim-backend) | **Node.js API and application backend.** Supports Smritim's application workflows, including data handling and service logic for medication diaries, adherence activities, reminders, and adverse-effect self-reporting. |
 
 ---
 
