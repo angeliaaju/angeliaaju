@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="research-banner.svg" alt="Research and engineering banner" width="100%" />
+</p>
+
 <!--
   Profile README for Angelia Aju Mathai
   Keep this page evidence-led: update project descriptions and links as public artifacts mature.
